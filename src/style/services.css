@@ -1,0 +1,24 @@
+
+
+.service-item span i{
+    font-size: 2.5rem;
+    color: #f9a826;
+}
+.service-item h4{
+    font-size: 1.2rem;
+    font-weight: 600;
+    transition: .3s;
+}
+.service-item h4:hover{
+    color: #f9a826;
+}
+
+/* Dekstop Media Size  */
+
+@media only screen and (max-width:992px){
+    .service-item h4{
+        font-size: 1.1rem;
+    }
+}
+
+

@@ -1,0 +1,46 @@
+.blog-item, .blog-time{
+    border: 1px solid #7c8a972a;
+    padding: 2px;
+}
+.read-more{
+    color: #f9a826;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: .3s;
+}
+.blog-item img {
+    border-radius: 4px;
+}
+.blog-info a {
+    font-size: 20px;
+    color: #333;
+}
+.read-more:hover{
+    color: #f9a826;
+}
+.blog-time span i{
+    color: #f9a826;
+}
+.author-name{
+    color: #000d6b;
+    font-weight: 600;
+}
+.author-name i{
+    font-weight: 500;
+}
+.blog-author{
+    color: #000d6b;
+    font-weight: 600;
+}
+.blog-author i{
+    font-weight: 500;
+}
+.blog-title{
+    color: #000d6b;
+    font-size: 1.2rem;
+    font-weight: 600;
+    transition: .3s;
+}
+.blog-title:hover{
+    color: #f9a826;
+}

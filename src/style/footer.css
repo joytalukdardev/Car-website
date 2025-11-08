@@ -1,0 +1,57 @@
+/* Footer CSS */
+.footer{
+    background-color: #000d6b;
+    padding-top: 50px;
+    padding-bottom: 15px;
+}
+.footer-logo i{
+    color: #fff;
+    font-weight: 400;
+}
+.footer-logo span{
+    color: #fff;
+    font-weight: 500;
+}
+.footer-logo-content{
+    color: rgba(255, 255, 255, 0.715);
+    margin-top: 15px;
+    line-height: 30px;
+}
+.quick-link{
+    background-color: transparent !important;
+}
+.quick-link a{
+    color: rgba(255, 255, 255, 0.715);
+    font-weight: 300;
+    transition: 0.3s;
+}
+.quick-link a:hover{
+    color: #f3990a;
+}
+.footer-link-title{
+    color: #fff;
+}
+.office-info{
+    color: rgba(255, 255, 255, 0.715);
+}
+.newsletter{
+    border: 1px solid #7c8a9672;
+    border-radius: 50px;
+    background-color:#020a4de9;
+    padding: 8px 12px;
+}
+.newsletter input{
+    background-color: transparent;
+    color: #fff;
+    border: none;
+    outline: none;
+}
+.newsletter span i {
+    color: #fff;
+}
+.footer-bottom{
+    border-top: 1px solid #7c8a9672 ;
+}
+.footer-bottom p{
+    color: rgba(255, 255, 255, 0.842);
+}

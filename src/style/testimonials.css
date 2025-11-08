@@ -1,0 +1,8 @@
+/* Responsive CSS */
+
+@media only screen and (max-width:768px){
+    .testimonial{
+        font-size: 0.8rem;
+        line-height: 1.5rem;
+    }
+}
